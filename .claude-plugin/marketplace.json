@@ -1,0 +1,16 @@
+{
+  "name": "workflow-skills",
+  "owner": {
+    "name": "gulaidahmed"
+  },
+  "plugins": [
+    {
+      "name": "workflow",
+      "source": "./plugins/workflow",
+      "description": "Stand-up, good-night, next short-video episode, and daily and weekly TikTok and Instagram analytics, for Claude Code projects run from a Status section in CLAUDE.md."
+    }
+  ],
+  "metadata": {
+    "description": "Day-to-day workflow skills for Claude Code: stand-up, good-night, short-video episodes, and TikTok and Instagram analytics."
+  }
+}

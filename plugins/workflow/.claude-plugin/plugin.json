@@ -1,0 +1,8 @@
+{
+  "name": "workflow",
+  "version": "1.0.0",
+  "description": "Stand-up, good-night, next short-video episode, and daily and weekly TikTok and Instagram analytics, for Claude Code projects run from a Status section in CLAUDE.md.",
+  "author": {
+    "name": "gulaidahmed"
+  }
+}
